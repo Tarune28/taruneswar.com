@@ -200,6 +200,7 @@ export const RESUME_DATA = {
       skills: [
         "Node.js",
         "Express.js",
+        "Fastify",
         "Django",
         "FastAPI",
         "Flask",
@@ -218,6 +219,7 @@ export const RESUME_DATA = {
         "Redis",
         "ElastiCache",
         "Prisma",
+        "Drizzle",
         "Supabase",
         "Firebase Firestore",
       ],
@@ -225,13 +227,14 @@ export const RESUME_DATA = {
     {
       category: "Cloud & DevOps",
       skills: [
-        "AWS (EKS / ECR / Aurora / ElastiCache)",
+        "AWS (EKS / ECR / Aurora / ElastiCache / SES)",
         "Azure DevOps",
         "Google Cloud",
         "Docker",
         "Kubernetes",
         "Pulumi (IaC)",
         "Jenkins",
+        "GitLab CI",
         "Datadog",
         "Linux",
         "Bash",
