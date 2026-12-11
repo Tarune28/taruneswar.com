@@ -1,67 +1,28 @@
-![cv](https://github.com/BartoszJarocki/cv/assets/1017620/79bdb9fc-0b20-4d2c-aafe-0526ad4a71d2)
+# taruneswar.com
 
-# Minimalist CV [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FBartoszJarocki%2Fcv)
+Source for my personal site, [taruneswar.com](https://www.taruneswar.com): education, experience, projects, and skills on a single page.
 
-Simple web app that renders minimalist CV with print-friendly layout.
+Built with Next.js 14, TypeScript, and Tailwind CSS, and deployed on Vercel. Every push to `main` goes to production.
 
-Built with Next.js and shadcn/ui, deployed on Vercel.
+## Run locally
 
-# Features
-
-- Setup only takes a few minutes [single config file](./src/data/resume-data.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/ui, TailwindCss
-- Auto generated Layout
-- Responsive for different devices
-- Optimized for Next.js and Vercel
-
-# Getting Started Locally
-
-1. Clone this repository to your local machine:
-
-   ```bash
-   git clone https://github.com/BartoszJarocki/cv.git
-   ```
-
-2. Move to the cloned directory
-
-   ```bash
-   cd cv
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   yarn install
-   ```
-
-4. Start the local Server:
-
-   ```bash
-   yarn dev
-   ```
-
-5. Open the [Config file](./src/data/resume-data.tsx) and make changes
-
-# Run with Docker
-
-Build the container
-
+```bash
+npm install
+npm run dev
 ```
+
+Then open [http://localhost:3000](http://localhost:3000).
+
+Most of the content lives in [`src/data/resume-data.tsx`](./src/data/resume-data.tsx). The page layout is in [`src/app/page.tsx`](./src/app/page.tsx).
+
+## Run with Docker
+
+```bash
 docker compose build
-```
-
-Run the container
-
-```
 docker compose up -d
+docker compose down
 ```
 
-Stop the Container
+## Credits
 
-```
-docker compose down 
-```
-
-# License
-
-[MIT](https://choosealicense.com/licenses/mit/)
+This site began as a fork of the open-source [Minimalist CV](https://github.com/BartoszJarocki/cv) template, and has since been rebuilt and redesigned. It's released under the [MIT License](./LICENSE).
