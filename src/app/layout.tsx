@@ -7,7 +7,7 @@ import React from "react";
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const DEFAULT_DESCRIPTION =
-  "Tarun Eswar is a computer science and mathematics student at Washington University in St. Louis and a software engineer with internship experience at Rivian, Stoke Space, and Fresenius Medical Care.";
+  "Tarun Eswar is a computer science and mathematics student at Washington University in St. Louis and an incoming software engineer at MongoDB, with internship experience at Rivian, Stoke Space, and Fresenius Medical Care.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -28,6 +28,7 @@ export const metadata: Metadata = {
     "mathematics",
     "Washington University in St. Louis",
     "WashU",
+    "MongoDB",
     "Rivian",
     "Stoke Space",
     "Fresenius Medical Care",

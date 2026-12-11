@@ -13,11 +13,11 @@ import { AwardCard } from "@/components/award-card";
 import "./globals.css";
 
 const HOME_DESCRIPTION =
-  "Tarun Eswar is a computer science and mathematics student at Washington University in St. Louis and a software engineer with internship experience at Rivian, Stoke Space, and Fresenius Medical Care.";
+  "Tarun Eswar is a computer science and mathematics student at Washington University in St. Louis and an incoming software engineer at MongoDB, with internship experience at Rivian, Stoke Space, and Fresenius Medical Care.";
 
 export const metadata: Metadata = {
   title: {
-    absolute: `${RESUME_DATA.name} | Software Engineer & ${RESUME_DATA.about}`,
+    absolute: `${RESUME_DATA.name} | Software Engineer & CS + Math at WashU`,
   },
   description: HOME_DESCRIPTION,
   alternates: {
@@ -26,13 +26,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     url: SITE_URL,
-    title: `${RESUME_DATA.name} | Software Engineer & ${RESUME_DATA.about}`,
+    title: `${RESUME_DATA.name} | Software Engineer & CS + Math at WashU`,
     description: HOME_DESCRIPTION,
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary",
-    title: `${RESUME_DATA.name} | Software Engineer & ${RESUME_DATA.about}`,
+    title: `${RESUME_DATA.name} | Software Engineer & CS + Math at WashU`,
     description: HOME_DESCRIPTION,
     images: [OG_IMAGE.url],
   },
@@ -49,6 +49,7 @@ const personJsonLd = {
   email: `mailto:${RESUME_DATA.contact.email}`,
   address: {
     "@type": "PostalAddress",
+    addressLocality: "Boston",
     addressRegion: "Massachusetts",
     addressCountry: "US",
   },
@@ -56,7 +57,7 @@ const personJsonLd = {
     "@type": "CollegeOrUniversity",
     name: edu.school,
   })),
-  knowsAbout: RESUME_DATA.skills,
+  knowsAbout: RESUME_DATA.skills.flatMap((group) => group.skills),
   sameAs: RESUME_DATA.contact.social
     .map((social) => social.url)
     .filter((url) => url.startsWith("http")),
@@ -346,10 +347,19 @@ export default function Page() {
 
         <Section>
           <h2 className="text-xl font-bold">Skills</h2>
-          <div className="flex flex-wrap gap-1">
-            {RESUME_DATA.skills.map((skill) => {
-              return <Badge key={skill}>{skill}</Badge>;
-            })}
+          <div className="space-y-3 print:space-y-2">
+            {RESUME_DATA.skills.map((group) => (
+              <div key={group.category} className="space-y-1.5">
+                <h3 className="font-mono text-sm text-muted-foreground">
+                  {group.category}
+                </h3>
+                <div className="flex flex-wrap gap-1">
+                  {group.skills.map((skill) => (
+                    <Badge key={skill}>{skill}</Badge>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
         </Section>
       </section>
