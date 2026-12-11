@@ -12,22 +12,7 @@ export const RESUME_DATA = {
   about: "CS + Math @ WashU",
   summary:
     "Hi, I’m Tarun, a current student at Washington University in St. Louis studying computer science and mathematics, and an incoming software engineer at MongoDB. I work primarily on backend architectures and distributed systems, with recent experience in distributed caching, event-driven services, and agent-orchestrated CI pipelines.",
-  tutoringSummary:
-    "Hi, I’m Tarun, a current student at Washington University in St. Louis. Throughout my time there, I’ve enjoyed math and computer science, and now I hope to help high school students achieve their full potential in these areas. With a strong background in mathematics, computer science, and engineering, my services range from AP to college-level classes. A more detailed overview of my services can be found below. ",
-  tutoringServices: [
-    "Algebra",
-    "Geometry",
-    "AP Pre-Calc",
-    "AP Calculus",
-    "Calculus III",
-    "AP Statistics",
-    "AP CSA",
-    "Discrete Math",
-  ],
-  tutoringContact:
-    "If you’re interested in learning more, feel free to contact me at e.tarun@wustl.edu. We will start with one free trial session and progress from there. If you require help in a subject related to either math or computer science that is not listed above, feel free to reach out--I'd be happy to let you know if I can help.",
   avatarUrl: "/headshot-1.jpeg",
-  tutoringAvatar: "/headshot-1.jpeg",
   personalWebsiteUrl: "https://www.taruneswar.com",
   contact: {
     email: "e.tarun@wustl.edu",
@@ -49,10 +34,6 @@ export const RESUME_DATA = {
         icon: DescriptionIcon,
       },
     ],
-    // tutoring: {
-    //   name: "Tarun",
-    //   url: "/tutoring",
-    // },
   },
   education: [
     {
