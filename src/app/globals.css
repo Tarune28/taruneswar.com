@@ -2,71 +2,72 @@
 @tailwind components;
 @tailwind utilities;
 
-
-
 @layer base {
   :root {
+    /* White paper, warm ink, one clay accent */
     --background: 0 0% 100%;
-    --foreground: 224 71.4% 4.1%;
+    --foreground: 30 3% 12%;
 
     --card: 0 0% 100%;
-    --card-foreground: 224 71.4% 4.1%;
+    --card-foreground: 30 3% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 224 71.4% 4.1%;
+    --popover-foreground: 30 3% 12%;
 
-    --primary: 220.9 39.3% 11%;
-    --primary-foreground: 210 20% 98%;
+    --primary: 30 3% 12%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 14.3% 95.9%;
-    --secondary-foreground: 220.9 39.3% 11%;
+    --secondary: 40 6% 95%;
+    --secondary-foreground: 30 3% 12%;
 
-    --muted: 220 14.3% 95.9%;
-    --muted-foreground: 220 8.9% 46.1%;
+    --muted: 40 8% 96%;
+    --muted-foreground: 40 4% 40%;
 
-    --accent: 220 14.3% 95.9%;
-    --accent-foreground: 220.9 39.3% 11%;
+    --accent: 40 8% 96%;
+    --accent-foreground: 30 3% 12%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 20% 98%;
+    --clay: 16 59% 45%;
 
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 224 71.4% 4.1%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
 
-    --radius: 0.5rem;
+    --border: 40 6% 89%;
+    --input: 40 6% 89%;
+    --ring: 16 59% 45%;
+
+    --radius: 0.625rem;
   }
 
-  
-
   .dark {
-    --background: 224 71.4% 4.1%;
-    --foreground: 210 20% 98%;
+    --background: 30 3% 12%;
+    --foreground: 48 23% 92%;
 
-    --card: 224 71.4% 4.1%;
-    --card-foreground: 210 20% 98%;
+    --card: 30 3% 12%;
+    --card-foreground: 48 23% 92%;
 
-    --popover: 224 71.4% 4.1%;
-    --popover-foreground: 210 20% 98%;
+    --popover: 30 3% 12%;
+    --popover-foreground: 48 23% 92%;
 
-    --primary: 210 20% 98%;
-    --primary-foreground: 220.9 39.3% 11%;
+    --primary: 48 23% 92%;
+    --primary-foreground: 30 3% 12%;
 
-    --secondary: 215 27.9% 16.9%;
-    --secondary-foreground: 210 20% 98%;
+    --secondary: 30 3% 18%;
+    --secondary-foreground: 48 23% 92%;
 
-    --muted: 215 27.9% 16.9%;
-    --muted-foreground: 217.9 10.6% 64.9%;
+    --muted: 30 3% 18%;
+    --muted-foreground: 40 6% 66%;
 
-    --accent: 215 27.9% 16.9%;
-    --accent-foreground: 210 20% 98%;
+    --accent: 30 3% 18%;
+    --accent-foreground: 48 23% 92%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 20% 98%;
+    --clay: 16 62% 62%;
 
-    --border: 215 27.9% 16.9%;
-    --input: 215 27.9% 16.9%;
-    --ring: 216 12.2% 83.9%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 48 23% 92%;
+
+    --border: 30 3% 22%;
+    --input: 30 3% 22%;
+    --ring: 16 62% 62%;
   }
 }
 
@@ -74,42 +75,53 @@
   * {
     @apply border-border;
   }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
   body {
     @apply bg-background text-foreground;
+    caret-color: hsl(var(--clay));
+  }
+  ::selection {
+    background: hsl(var(--clay) / 0.18);
+    color: hsl(var(--foreground));
+  }
+  a {
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    animation: reveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .reveal-late {
+    animation: reveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
   }
 }
 
 .print-force-new-page {
   page-break-before: always;
-}
-
-
-.splitscreen {
-  display: flex!important;
-}
-
-.splitscreen .right {
-  flex: 6.5;
-}
-
-.splitscreen .left {
-  flex: 1;
-  padding-left: 29px;
-  padding-top: 7px;
-  margin-top: auto!important;
-  margin-bottom: auto!important;
-}
-
-.right {
-  display: inline!important;
-
-}
-
-.font-bold {
-  font-weight: 800!important;
-}
-
-.mx-auto {
-  margin-left: auto!important;
-  margin-right: auto!important;
 }

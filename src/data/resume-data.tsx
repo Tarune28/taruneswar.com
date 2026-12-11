@@ -116,6 +116,15 @@ export const RESUME_DATA = {
         "Teaching assistant for CSE 1302 (Introduction to Computer Engineering) and CSE 3302 (Object-Oriented Software Development Lab).",
     },
     {
+      company: "Self-employed",
+      badges: [],
+      title: "Private Tutor",
+      start: "2024",
+      end: "2026",
+      description:
+        "Tutored 6+ students one-on-one for 200+ hours across Pre-Calculus, AP Calculus BC, Multivariable Calculus, Physics, and SAT prep.",
+    },
+    {
       company: "Staples",
       link: "https://www.staples.com/",
       badges: ["Shrewsbury, MA"],
@@ -319,16 +328,6 @@ export const RESUME_DATA = {
       link: {
         label: "roadmap-wpi.web.app",
         href: "https://roadmap-wpi.web.app",
-      },
-      production: false,
-    },
-    {
-      title: "WashU Course Planner",
-      techStack: ["ReactJS", "NodeJS", "ExpressJS", "Prisma", "MUI"],
-      description: "Helping students plan their WashU academic journey",
-      link: {
-        label: "github.com/dscwashu",
-        href: "https://github.com/dscwashu/washu-course-planner",
       },
       production: false,
     },
