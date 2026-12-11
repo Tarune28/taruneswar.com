@@ -146,7 +146,7 @@ export default function Page() {
                 key="Number of Students"
                 title="Number of Students"
                 description="both current and prior"
-                number="14"
+                number="10+"
                 text_size="lg"
               />
               <NumberCard

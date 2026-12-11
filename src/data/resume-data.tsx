@@ -103,7 +103,7 @@ export const RESUME_DATA = {
       start: "2024",
       end: "2026",
       description:
-        "Tutored 6+ students one-on-one for 200+ hours across Pre-Calculus, AP Calculus BC, Multivariable Calculus, Physics, and SAT prep.",
+        "Tutored 10+ students one-on-one for 200+ hours across Pre-Calculus, AP Calculus BC, Multivariable Calculus, Physics, and SAT prep.",
     },
     {
       company: "Staples",
