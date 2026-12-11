@@ -1,3 +1,5 @@
+"use client";
+
 import {
   Card,
   CardHeader,
@@ -21,14 +23,17 @@ interface Props {
 
 export function TutorCard({ title, description, link, isProject }: Props) {
 
-  function getRandomColor() {
-    const hue = Math.floor(Math.random() * 200) + 40; // Hues between 40° and 240°
-    const saturation = Math.floor(Math.random() * 20) + 60; // Saturation: 60% to 80%
-    const lightness = Math.floor(Math.random() * 20) + 50; // Lightness: 50% to 70%
+  // Derive a stable color from the title so server and client render the same value.
+  function getColor(seed: string) {
+    let hash = 0;
+    for (const char of seed) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+    const hue = (hash % 200) + 40; // Hues between 40° and 240°
+    const saturation = ((hash >>> 8) % 20) + 60; // Saturation: 60% to 80%
+    const lightness = ((hash >>> 16) % 20) + 50; // Lightness: 50% to 70%
     return `hsl(${hue}, ${saturation}%, ${lightness}%)`;
   }
-  
-  const color = getRandomColor();
+
+  const color = getColor(title);
 
 
 
