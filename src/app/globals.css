@@ -52,6 +52,13 @@
   body {
     @apply bg-background text-foreground;
     caret-color: hsl(var(--ink));
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  /* Keep the email address copyable */
+  a[href^="mailto:"] {
+    -webkit-user-select: text;
+    user-select: text;
   }
   ::selection {
     background: hsl(var(--ink) / 0.14);

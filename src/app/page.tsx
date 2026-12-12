@@ -214,9 +214,9 @@ export default function Page() {
             </p>
           </div>
 
-          <Avatar className="size-28 shrink-0 rounded-2xl shadow-[0_8px_24px_-12px_rgba(31,30,29,0.35)] md:size-36">
+          <Avatar className="size-28 shrink-0 rounded-md ring-1 ring-foreground/10 md:size-36">
             <AvatarImage alt={RESUME_DATA.name} src={RESUME_DATA.avatarUrl} />
-            <AvatarFallback className="rounded-2xl">
+            <AvatarFallback className="rounded-md">
               {RESUME_DATA.initials}
             </AvatarFallback>
           </Avatar>
@@ -346,8 +346,14 @@ export default function Page() {
           </dl>
         </section>
 
-        <footer className="border-t pt-6 text-sm text-muted-foreground print:hidden">
-          © {new Date().getFullYear()} {RESUME_DATA.name}
+        <footer className="flex flex-wrap justify-between gap-x-6 gap-y-1 border-t pt-6 text-sm text-muted-foreground print:hidden">
+          <span>© {new Date().getFullYear()} {RESUME_DATA.name}</span>
+          <a
+            href={`mailto:${RESUME_DATA.contact.email}`}
+            className="decoration-ink/50 transition-colors hover:text-foreground hover:underline"
+          >
+            {RESUME_DATA.contact.email}
+          </a>
         </footer>
       </div>
     </main>

@@ -15,7 +15,7 @@ export const RESUME_DATA = {
   avatarUrl: "/headshot-1.jpeg",
   personalWebsiteUrl: "https://www.taruneswar.com",
   contact: {
-    email: "e.tarun@wustl.edu",
+    email: "tarun.eswar15@gmail.com",
     // tel: "+19784939450",
     social: [
       {
