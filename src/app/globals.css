@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    /* White paper, warm ink, one clay accent */
+    /* White paper, warm ink, one cognac accent */
     --background: 0 0% 100%;
     --foreground: 30 3% 12%;
 
@@ -26,48 +26,16 @@
     --accent: 40 8% 96%;
     --accent-foreground: 30 3% 12%;
 
-    --clay: 16 59% 45%;
+    --ink: 22 52% 34%;
 
     --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 100%;
 
     --border: 40 6% 89%;
     --input: 40 6% 89%;
-    --ring: 16 59% 45%;
+    --ring: 22 52% 34%;
 
     --radius: 0.625rem;
-  }
-
-  .dark {
-    --background: 30 3% 12%;
-    --foreground: 48 23% 92%;
-
-    --card: 30 3% 12%;
-    --card-foreground: 48 23% 92%;
-
-    --popover: 30 3% 12%;
-    --popover-foreground: 48 23% 92%;
-
-    --primary: 48 23% 92%;
-    --primary-foreground: 30 3% 12%;
-
-    --secondary: 30 3% 18%;
-    --secondary-foreground: 48 23% 92%;
-
-    --muted: 30 3% 18%;
-    --muted-foreground: 40 6% 66%;
-
-    --accent: 30 3% 18%;
-    --accent-foreground: 48 23% 92%;
-
-    --clay: 16 62% 62%;
-
-    --destructive: 0 62% 40%;
-    --destructive-foreground: 48 23% 92%;
-
-    --border: 30 3% 22%;
-    --input: 30 3% 22%;
-    --ring: 16 62% 62%;
   }
 }
 
@@ -83,10 +51,10 @@
   }
   body {
     @apply bg-background text-foreground;
-    caret-color: hsl(var(--clay));
+    caret-color: hsl(var(--ink));
   }
   ::selection {
-    background: hsl(var(--clay) / 0.18);
+    background: hsl(var(--ink) / 0.14);
     color: hsl(var(--foreground));
   }
   a {

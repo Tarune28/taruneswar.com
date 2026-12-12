@@ -109,12 +109,12 @@ function ExternalLink({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group inline-flex items-baseline gap-1 decoration-clay/50 hover:underline ${className ?? ""}`}
+      className={`group inline-flex items-baseline gap-1 decoration-ink/50 hover:underline ${className ?? ""}`}
     >
       {children}
       <ArrowUpRight
         aria-hidden
-        className="size-3.5 translate-y-px self-center text-muted-foreground transition-transform duration-300 ease-out group-hover:-translate-y-px group-hover:translate-x-px group-hover:text-clay"
+        className="size-3.5 translate-y-px self-center text-muted-foreground transition-transform duration-300 ease-out group-hover:-translate-y-px group-hover:translate-x-px group-hover:text-ink"
       />
     </a>
   );
@@ -177,7 +177,7 @@ export default function Page() {
       <div className="mx-auto w-full max-w-[44rem] space-y-16 print:space-y-8 md:space-y-20">
         <header className="reveal flex flex-col-reverse gap-8 sm:flex-row sm:items-center sm:justify-between">
           <div className="space-y-4">
-            <h1 className="font-serif text-5xl font-normal leading-[1.02] tracking-[-0.025em] text-balance md:text-6xl">
+            <h1 className="font-serif text-4xl font-normal leading-[1.02] tracking-[-0.025em] text-balance md:text-5xl">
               {RESUME_DATA.name}
             </h1>
             <p className="text-lg text-foreground/80">{RESUME_DATA.about}</p>
@@ -191,7 +191,7 @@ export default function Page() {
             >
               <a
                 href={`mailto:${RESUME_DATA.contact.email}`}
-                className="inline-flex items-center gap-1.5 text-foreground/80 decoration-clay/50 transition-colors hover:text-foreground hover:underline"
+                className="inline-flex items-center gap-1.5 text-foreground/80 decoration-ink/50 transition-colors hover:text-foreground hover:underline"
               >
                 <MailIcon aria-hidden className="size-4" />
                 Email
@@ -202,7 +202,7 @@ export default function Page() {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-foreground/80 decoration-clay/50 transition-colors hover:text-foreground hover:underline"
+                  className="inline-flex items-center gap-1.5 text-foreground/80 decoration-ink/50 transition-colors hover:text-foreground hover:underline"
                 >
                   <social.icon aria-hidden className="size-4" />
                   {social.name}
@@ -224,7 +224,7 @@ export default function Page() {
 
         <section className="reveal-late space-y-4">
           <SectionHeading>About</SectionHeading>
-          <p className="max-w-[62ch] text-pretty text-[17px] leading-[1.7] text-foreground/85">
+          <p className="max-w-[60ch] text-pretty font-serif text-[18px] leading-[1.6] text-foreground/90">
             {RESUME_DATA.summary}
           </p>
         </section>

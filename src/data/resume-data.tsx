@@ -81,8 +81,8 @@ export const RESUME_DATA = {
       company: "Self-employed",
       badges: [],
       title: "Private Tutor",
-      start: "2024",
-      end: "2026",
+      start: "May 2024",
+      end: "Mar 2026",
       description:
         "Tutored 10+ students one-on-one for 200+ hours across Pre-Calculus, AP Calculus BC, Multivariable Calculus, Physics, and SAT prep.",
     },
